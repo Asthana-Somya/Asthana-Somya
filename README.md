@@ -22,7 +22,6 @@
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Asthana-Somya&theme=radical&show_icons=true&include_all_commits=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Asthana-Somya&theme=radical)
 
