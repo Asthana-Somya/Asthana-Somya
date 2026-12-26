@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Asthana Somya</h1>
-<h3 align="center">Application Engineer @ Newgen Software | Java & SpringBoot Developer</h3>
+<h3 align="center">Software Engineer @ Newgen Software | Java & SpringBoot Developer</h3>
 
 ---
 
-🔭 **Currently working at** Newgen Software as an Application Engineer  
+🔭 **Currently working at** Newgen Software as an Software Engineer  
 🌱 **Tech I work with:** Java, Spring Boot, JavaScript, CSS, SQL  
 💡 **Passionate about** building robust backend systems & clean web interfaces  
 📫 **Reach me at:** [LinkedIn](https://linkedin.com/in/asthana-somya)
